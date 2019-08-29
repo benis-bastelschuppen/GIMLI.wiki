@@ -1,0 +1,39 @@
+# Welcome to the GIMLI wiki!
+
+## Contents:  
+What is GIMLI?  
+It's all JSON  
+GML-Structures: (ROOT) ROOMS ITEMS SOUNDS PANELS  
+jBash-Commands  
+
+What is GIMLI?
+
+GIMLI is short for "Game Induced Markup Language Interpreter" and also the name of a dwarf from "The Lord of the Rings" from J.R.R. Tolkien.
+
+GIML or GML is the Markup Language I "invented" and the Interpreter-prototype for that language runs in JavaScript. Maybe browsers will have a native GML-interpreter in the future - let's hope for that.
+
+It shall introduce a new way of making websites: More like a game and less like a book.
+
+"Game Induced" means, that you use the website more like a game (GIMLI is point&click-adventure-alike) than a "book with images".
+Because nowadays most websites look like a book: There is some text, there are some fields to pick/fill in, also with text, and there is a description image beneath some text. But I remember another Internet from "the movies", the old cyber-movies where there was no real internet (in real life) yet. In the movies vision of the internet, you fly through 3d "cities of files" and have a lot of fun just flying through that infrastructure. See "Johnny Mnemonic" for reference.
+
+But GIMLI is another "another" type of internet: A typical GIMLI site looks like an old adventure but lacking the characters.
+Everyone can use Paint or even Photoshop/Gimp/Inkscape. So it is better to make a 2d representation, for that more "websites" may pop up with GIML as background "engine". To make a 3D model takes more effort than to put some pixels into a paint image. I personally did not get how to make a model in "Second Life" back in the days, so I left it...
+
+GIMLI is based on the vision of the community "website" seen in "Halt & Catch Fire".
+
+GIMLI actually provides you with 4 structures:
+A ROOM can be filled with ITEMS. ITEMS can produce SOUNDS and run scripts. PANELS can be opened by script.
+
+A ROOM just has a background image. Ok, there are some more props, but that's about it. ROOMs are the "Pages" of a GIML-site.
+An ITEM is an image where the mouse can move over, which can be highlighted, show some text and play a sound when clicked, beneath executing a script. ITEMS must be placed into ROOMs.
+
+There is a SOUNDS structure with the names and filenames of sounds which can be played.
+
+And last but not least there are PANELS. PANELS are meant to show text and create dialogues or other informational blocks of text. A Panel has some text on the upper side and some buttons on the bottom to click on. PANELS can be shown by clicking on an ITEM.
+
+There is also a console system. This system is used for the scripts and you can extend it to your needs with new commands.
+
+The big deal is really not so big: Instead of checking just a square for collision, like with a link-div or button, we check each item pixel for pixel if the mouse is over it. If the pixel is transparent, there is no collision. And with that little trick, we can throw images over images as links and (if the non-alpha pixels do not collide) without great effort, really fast produced.
+
+Example: I have a room image. I want to highlight something in that room, when the mouse is over it and something other, too. So, I just cut out the stuff with GIMP, make it on a new layer, with another color, and save only that layer as item image. Now I have an image THE SAME SIZE as the room image, but only with some 10 pixels which are not transparent. And there are other images like that, all "over each other". I do not have to care about the position of the items, because I can put the "whole" room sized images with just the relevant pixels ALL on position 0,0. That saves a lot of time, from the web designer view. And to save disk space, I can make the sizing and positioning later, If I really want to.
