@@ -9,7 +9,7 @@ Ok, first of all: The test site for that project (the GML-site which is loaded f
 ### Firefox
 On firefox you may need to fiddle in the settings.
 
-Go to _about:config_
-Search for _security.fileuri.strict_origin_policy_ and set it to _false_
+Go to _about:config_  
+Search for _security.fileuri.strict_origin_policy_ and set it to _false_  
 
 I only use Firefox for developing.
