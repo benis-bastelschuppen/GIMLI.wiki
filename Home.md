@@ -1,7 +1,12 @@
 # Welcome to the GIMLI wiki!
 
+_This wiki is under construction, please be patient._
+_You can refer to the documentation in the repository meanwhile._
+
 ## Contents:  
 What is GIMLI?  
+CORS problems  
+   Disabling CORS for local testing.
 It's all JSON  
 GML-Structures: (ROOT) ROOMS ITEMS SOUNDS PANELS  
 jBash-Commands  
