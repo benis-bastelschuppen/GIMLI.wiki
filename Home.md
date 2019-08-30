@@ -8,7 +8,7 @@ _You can refer to the documentation in the repository meanwhile._
 * [[Installation]]  
 * * [[CORS problems|Installation#CORS Problems]]  
 * * * [[Disabling CORS for local testing.|Installation#Disabling CORS for local testing]]   
-* It's all JSON  
+* [[It's all JSON|JSON]]  
 * GML-Structures:
 * * (ROOT)
 * * ROOMS
