@@ -9,7 +9,13 @@ _You can refer to the documentation in the repository meanwhile._
 * * [[GML structures (overview)|Home#GML structures]]
 * [[Installation]]  
 * * [[CORS problems|Installation#CORS Problems]]  
-* * * [[Disabling CORS for local testing.|Installation#Disabling CORS for local testing]] 
+* * * [[Disabling CORS for local testing.|Installation#Disabling CORS for local testing]]
+* The GML structure
+* * [[The root structure|GML_ROOT]]
+* * [[SOUNDS|GML_SOUNDS]]
+* * [[ROOMS|GML_ROOMS]]
+* * [[ITEMS|GML_ITEMS]]
+* * [[PANELS|GML_PANELS]]
 * [[About]]  
 
 ## What is GIML[i]?
