@@ -9,7 +9,8 @@ _You can refer to the documentation in the repository meanwhile._
 * * [[GML structures (overview)|Home#GML structures]]
 * [[Installation]]  
 * * [[CORS problems|Installation#CORS Problems]]  
-* * * [[Disabling CORS for local testing.|Installation#Disabling CORS for local testing]]   
+* * * [[Disabling CORS for local testing.|Installation#Disabling CORS for local testing]] 
+* [[About]]  
 
 ## What is GIML[i]?
 
