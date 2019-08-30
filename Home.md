@@ -35,7 +35,9 @@ GIMLI is based on the vision of the community "website" seen in "Halt & Catch Fi
 ## A little example
 In your "old" amazon store, you can pick stuff like in a catalogue. For amazon that's good because they have no "trade buildings". But your local groceries store could be made online wit GML. Some fotos of the whole store. Then highlight each product on the fotos (create _ITEMS_). Each click on a such highlighted _ITEM_ would put that item into the shopping cart. Also, maybe a nice sound would play. Last you only need one _PANEL_ for the payment process. And then the end-user just walks through that store like in an adventure game and can buy..real stuff. Also, each item could open an info _PANEL_. I think, just only to see that online groceries store would be an experience, without buying anything...
 
-GIMLI actually provides you with 4 structures:
+## GML structures
+
+GML actually provides you with 4 structures:
 A _ROOM_ can be filled with _ITEMS_. _ITEMS_ can play _SOUNDS_ and run scripts. _PANELS_ can be opened by script.
 
 * A _ROOM_ just has a background image. Ok, there are some more props, but that's about it. _ROOM_s are the "pages" of a GIML-site.
