@@ -1,15 +1,17 @@
-# GIML[I] Documentation
+# GIML[i] Documentation
 
 _This wiki is under construction, please be patient._
 _You can refer to the documentation in the repository meanwhile._
 
 ## Contents:  
-* [[What is GIML{i}?|Home#What is GIMLI?]]
+* [[What is GIML[i]?|Home#What is GIML[i]?]]
+* * [[A little example|Home#A little example]]
+* * [[GML structures (overview)|Home#GML structures]]
 * [[Installation]]  
 * * [[CORS problems|Installation#CORS Problems]]  
 * * * [[Disabling CORS for local testing.|Installation#Disabling CORS for local testing]]   
 
-## What is GIMLI?
+## What is GIML[i]?
 
 GIMLI is short for "Game Induced Markup Language Interpreter" and is also the name of a dwarf from "The Lord of the Rings" from J.R.R. Tolkien.
 
@@ -30,10 +32,10 @@ GML shall introduce a new way of making websites: More like a game and less like
 "Game Induced" means, that you use the website more like a game (GIMLI is point&click-adventure-alike) than a "book with images".
 Because nowadays most websites look like a book: There is some text, there are some fields to pick/fill in, also with text, and there is a description image beneath some text. But I remember another Internet from "the movies", the old cyber-movies where there was no real internet (in real life) yet. In the movies vision of the internet, you fly through 3d "cities of files" and have a lot of fun just flying through that infrastructure. See "Johnny Mnemonic" for reference.
 
-But GIMLI is another "another" type of internet: A typical GIMLI site looks like an old adventure but lacking the characters.
+But GIML[i] is another "another" type of internet: A typical GIML site looks like an old adventure but lacking the characters.
 Everyone can use Paint or even Photoshop/Gimp/Inkscape. So it is better to make a 2d representation, for that more "websites" may pop up with GIML as background "engine". To make a 3D model takes more effort than to put some pixels into a paint image. I personally did not get how to make a model in "Second Life" back in the days, so I left it...
 
-GIMLI is based on the vision of the community "website" seen in "Halt & Catch Fire".
+GIML[i] is based on the vision of the community "website" seen in "Halt & Catch Fire".
 
 ## A little example
 In your "old" amazon store, you can pick stuff like in a catalogue. For amazon that's good because they have no "trade buildings". But your local groceries store could be made online wit GML. Some fotos of the whole store. Then highlight each product on the fotos (create _ITEMS_). Each click on a such highlighted _ITEM_ would put that item into the shopping cart. Also, maybe a nice sound would play. Last you only need one _PANEL_ for the payment process. And then the end-user just walks through that store like in an adventure game and can buy..real stuff. Also, each item could open an info _PANEL_. I think, just only to see that online groceries store would be an experience, without buying anything...
