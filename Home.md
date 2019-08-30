@@ -6,8 +6,8 @@ _You can refer to the documentation in the repository meanwhile._
 ## Contents:  
 * [[What is GIMLI?|Home#What is GIMLI?]]
 * [[Installation]]  
-* [[CORS problems|CORS]]  
-* * [[Disabling CORS for local testing.|CORS#Disabling CORS for local testing]]   
+* * [[CORS problems|CORS]]  
+* * * [[Disabling CORS for local testing.|CORS#Disabling CORS for local testing]]   
 * It's all JSON  
 * GML-Structures:
 * * (ROOT)
