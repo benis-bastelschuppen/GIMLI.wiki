@@ -32,15 +32,19 @@ Everyone can use Paint or even Photoshop/Gimp/Inkscape. So it is better to make 
 
 GIMLI is based on the vision of the community "website" seen in "Halt & Catch Fire".
 
+## A little example
+In your "old" amazon store, you can pick stuff like in a catalogue. For amazon that's good because they have no "trade buildings". But your local groceries store could be made online wit GML. Some fotos of the whole store. Then highlight each product on the fotos (create _ITEMS_). Each click on a such highlighted _ITEM_ would put that item into the shopping cart. Also, maybe a nice sound would play. Last you only need one _PANEL_ for the payment process. And then the end-user just walks through that store like in an adventure game and can buy..real stuff. Also, each item could open an info _PANEL_. I think, just only to see that online groceries store would be an experience, without buying anything...
+
 GIMLI actually provides you with 4 structures:
-A ROOM can be filled with ITEMS. ITEMS can produce SOUNDS and run scripts. PANELS can be opened by script.
+A _ROOM_ can be filled with _ITEMS_. _ITEMS_ can play _SOUNDS_ and run scripts. _PANELS_ can be opened by script.
 
-A ROOM just has a background image. Ok, there are some more props, but that's about it. ROOMs are the "Pages" of a GIML-site.
-An ITEM is an image where the mouse can move over, which can be highlighted, show some text and play a sound when clicked, beneath executing a script. ITEMS must be placed into ROOMs.
+* A _ROOM_ just has a background image. Ok, there are some more props, but that's about it. _ROOM_s are the "pages" of a GIML-site.
+* An _ITEM_ is an image where the mouse can move over, which can be highlighted, show some text and play a _SOUND_ when clicked, beneath executing a script. _ITEMS_ must be placed into _ROOM_s.
 
-There is a SOUNDS structure with the names and filenames of sounds which can be played.
+* There is a _SOUNDS_ structure with the names and filenames of sounds which can be played.
+They can yet only be played while clicking on an item but it is planned to make a script command for playing sound and background music, and also to build a BGM (BackGroundMusic) tag into the _ROOM_-structure.
 
-And last but not least there are PANELS. PANELS are meant to show text and create dialogues or other informational blocks of text. A Panel has some text on the upper side and some buttons on the bottom to click on. PANELS can be shown by clicking on an ITEM.
+* And last but not least there are PANELS. PANELS are meant to show text and create dialogues or other informational blocks of text. A Panel has some text on the upper side and some buttons on the bottom to click on. PANELS can be shown by clicking on an ITEM.
 
 There is also a console system. This system is used for the scripts and you can extend it to your needs with new commands.
 
