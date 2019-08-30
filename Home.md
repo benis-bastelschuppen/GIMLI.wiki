@@ -45,7 +45,10 @@ Everyone can use Paint or even Photoshop/Gimp/Inkscape. So it is better to make 
 GIML[i] is based on the vision of the community "website" seen in "Halt & Catch Fire".
 
 ## A little example
-In your "old" amazon store, you can pick stuff like in a catalogue. For amazon that's good because they have no "trade buildings". But your local groceries store could be made online wit GML. Some fotos of the whole store. Then highlight each product on the fotos (create _ITEMS_). Each click on a such highlighted _ITEM_ would put that item into the shopping cart. Also, maybe a nice sound would play. Last you only need one _PANEL_ for the payment process. And then the end-user just walks through that store like in an adventure game and can buy..real stuff. Also, each item could open an info _PANEL_. I think, just only to see that online groceries store would be an experience, without buying anything...
+In your "old" amazon store, you can pick stuff somewhat like in an "extended" paper catalogue. There are some product images with some text benath it, like in a book. Only difference is the little search box on the top and, of course, the "interactivity" of the search results, which you do not have in a book. For amazon that's good because they have no "trade buildings".
+
+
+But your local groceries store could be made online wit GML. Some photos of the whole store. Then highlight each product on the photos (create _ITEMS_). Each click on a such highlighted _ITEM_ would put that item into the shopping cart. Also, maybe a nice sound would play. Last you only need one _PANEL_ for the payment process. And then the end-user just walks through that store like in an adventure game and can buy..real stuff. Also, each item could open an info _PANEL_. I think, just only to see that online groceries store would be an experience, without buying anything...
 
 ## GML structures
 
