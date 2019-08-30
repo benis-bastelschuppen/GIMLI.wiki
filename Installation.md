@@ -2,6 +2,8 @@
 
 GIML is a markup language. It should not be installed. It should run natively with the browser. Until that happens, you can use this JavaScript prototype.
 
+Just clone/download this project in a folder where you want and run it. See below.
+
 * It's written in pure JavaScript
 Just copy all the files where you want on your server and refer to the page _interpreter/index.html_
 
