@@ -1,28 +1,31 @@
-# Welcome to the GIMLI wiki!
+# GIML[I] Documentation
 
 _This wiki is under construction, please be patient._
 _You can refer to the documentation in the repository meanwhile._
 
 ## Contents:  
-* [[What is GIMLI?|Home#What is GIMLI?]]
+* [[What is GIML{i}?|Home#What is GIMLI?]]
 * [[Installation]]  
 * * [[CORS problems|Installation#CORS Problems]]  
 * * * [[Disabling CORS for local testing.|Installation#Disabling CORS for local testing]]   
-* [[It's all JSON|JSON]]  
-* GML-Structures:
-* * (ROOT)
-* * ROOMS
-* * ITEMS
-* * SOUNDS PANELS  
-* * jBash-Commands  
 
 ## What is GIMLI?
 
-GIMLI is short for "Game Induced Markup Language Interpreter" and also the name of a dwarf from "The Lord of the Rings" from J.R.R. Tolkien.
+GIMLI is short for "Game Induced Markup Language Interpreter" and is also the name of a dwarf from "The Lord of the Rings" from J.R.R. Tolkien.
 
-GIML or GML is the Markup Language I "invented" and the Interpreter-prototype for that language runs in JavaScript. Maybe browsers will have a native GML-interpreter in the future - let's hope for that.
+So, it is a markup language like HTML. This JavaScript-interpreter is just a prototype to show the functionality of a GIML-page. I would like to have a real GIML-Browser in the end, maybe a fork of the FireFox-Browser which natively understands the GML, so that there has to be no html web page "around" it like now.
 
-It shall introduce a new way of making websites: More like a game and less like a book.
+Game induced means that there are images and the web page is interactive. It is not only text with some images beneath it, like a page of a book, but images with images on them which can be interactively used like in a point&click-adventure game.
+
+For that, a GIML-page does not only contain one or more GML (alike HTML) files but also a file structure with much images put into there. The GML files only describe, how and when those images are loaded and placed, and what the items can do when there is a click.
+
+In short, a GML file contains some global variables, some locations with their own variables and some items with their own variables, which all will be put and linked together by the interpreter to create a view like in an old adventure game (E.g. Monkey Island). Also, since v0.2.x, there is a sound-bank for playing sounds after a click on an item, and more.
+And since v0.5.x there are panels to show text and make dialogues/multiple choice decisions.
+There are no visible user characters included yet but you can browse a GML page somewhat like in the game "Myst".
+
+Note that a GIML page runs on the client side. It does not need any PHP or NodeJS server stuff (right now) and no complex framework like Symfony is needed. Also, NO cookies are involved and no user login or other database stuff is needed on the core system.
+
+GML shall introduce a new way of making websites: More like a game and less like a book.
 
 "Game Induced" means, that you use the website more like a game (GIMLI is point&click-adventure-alike) than a "book with images".
 Because nowadays most websites look like a book: There is some text, there are some fields to pick/fill in, also with text, and there is a description image beneath some text. But I remember another Internet from "the movies", the old cyber-movies where there was no real internet (in real life) yet. In the movies vision of the internet, you fly through 3d "cities of files" and have a lot of fun just flying through that infrastructure. See "Johnny Mnemonic" for reference.
