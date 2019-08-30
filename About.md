@@ -11,6 +11,7 @@ All GML data is saved in the [JSON](https://json.org/) format.
 
 ## Graphics
 All photos for the test site weren taken in Grenchen, Switzerland by Benedict Jäggi.  
+
 [GIMP](https://www.gimp.org/) was the tool used for editing the graphics.  
 
 This were the steps I used for making the pixelated graphics:
