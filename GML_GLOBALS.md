@@ -14,3 +14,5 @@ Optional parameters have a default value.
 <tr><td>SOUNDS</td><td>---</td><td>[empty array]</td><td>Array containing all sound-files. See [[SOUNDS|GML_SOUNDS]].</td></tr>
 <tr><td>PANELS</td><td>---</td><td>[empty array]</td><td>Array containing all panels. A panel is a text box with several buttons to choose from. See [[PANELS|GML_PANELS]].</td></tr>
 </table>
+
+Next: [[SOUNDS structure|GML_SOUNDS]]
