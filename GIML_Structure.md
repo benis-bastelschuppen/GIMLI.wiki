@@ -6,7 +6,7 @@ This article explains the construction of typical GML-files. Also, you may need 
 * [[Introduction|GIML_Structure#Introduction]]  
 * [[Direct Links|GIML_Structure#Direct Links]]  
 * [[It's plain JSON|GIML_Structure#It's plain JSON]]  
-* [[Global Values|GIML_Structure#Global Values]]
+* [[Global Values|GML_GLOBALS]]
 * [[The Sounds|GIML_Structure#Sounds]]
 * [[The Locations/Rooms|GIML_Structure#Locations/Rooms]]
 * [[The Items|GIML_Structure#Items]]
