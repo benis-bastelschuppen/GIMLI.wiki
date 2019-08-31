@@ -6,7 +6,7 @@ _You can refer to the documentation in the repository meanwhile._
 You can read this wiki like a book: At the end of each page is a "Next"-link, so you can learn GML the...right way. :)
 
 This is the GIMLI test site up and running (to give you the right feeling just from start):  
-[http://ben0bi.dlinkddns.com]  
+[http://ben0bi.dlinkddns.com](http://ben0bi.dlinkddns.com)  
 (note that I do not have an SSL-certificate and I am to lazy to set that up, so sorry for the lacking "s" in the http.)  
 
 ## Contents:  
