@@ -31,7 +31,7 @@ You can add a room name as key to your (HTML-)URL*. E.g.: _.../index.html?my_roo
 ## It's plain JSON
 GML files are written in the JSON format, so they can be loaded by just anything and are human readable and easy to edit.  
 
-The scripts for the items are written in JavaScript which makes them compatible for all browsers. They will be loaded into the jBash-command structure to be used with the items. See the built-in jump (GIMLI) and link (jBash) commands.  
+The scripts for the items are written in JavaScript which makes them compatible for all browsers. They will be loaded into the jBash-command structure to be used with the items. See the built-in _jump_ (GIMLI) and _link_ (jBash) commands.  
 
 All GIML command names will be converted to uppercase.  
 All jBash commands will be converted to lowercase.  
