@@ -11,5 +11,6 @@ Optional parameters have a default value.
 <tr><td>SCALE</td><td>SCALEFACTOR</td><td>1.0</td><td>The global scale factor which will be applied to all rooms and items. Actually, the scale factor of the last loaded file will be taken, if there are more than one.</td></tr>
 <tr><td>ROOMS</td><td>LOCATIONS</td><td>[empty array]</td><td>Array containing all rooms with their values. See [[ROOMS|GML_ROOMS]].</td></tr>
 <tr><td>ITEMS</td><td>---</td><td>[empty array]</td><td>Array containing all items with their values. See [[ITEMS|GML_ITEMS]].</td></tr>
-SOUNDS 	--- 	[empty array] 	Array containing all sound-files. See [[SOUNDS|GML_SOUNDS]]
-PANELS 	--- 	[empty array] 	Array containing all panels. A panel is a text box with several buttons to choose from. See [[PANELS|GML_PANELS]]
+<tr><td>SOUNDS</td><td>---</td><td>[empty array]</td><td>Array containing all sound-files. See [[SOUNDS|GML_SOUNDS]].</td></tr>
+<tr><td>PANELS</td><td>---</td><td>[empty array]</td><td>Array containing all panels. A panel is a text box with several buttons to choose from. See [[PANELS|GML_PANELS]].</td></tr>
+</table>
