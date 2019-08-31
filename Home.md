@@ -11,7 +11,7 @@ _You can refer to the documentation in the repository meanwhile._
 * * [[CORS problems|Installation#CORS Problems]]  
 * * * [[Disabling CORS for local testing.|Installation#Disabling CORS for local testing]]
 * [[GML File Structure|GIML_Structure]]
-* * [[The root structure|GML_ROOT]]
+* * [[GLOBAL VALUES|GML_GLOBALS]]
 * * [[SOUNDS|GML_SOUNDS]]
 * * [[ROOMS|GML_ROOMS]]
 * * [[ITEMS|GML_ITEMS]]
