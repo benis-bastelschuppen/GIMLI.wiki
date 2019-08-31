@@ -1,7 +1,9 @@
 # The GIML structure
 
-This article explains the construction of typical GML-files. Also, you may need some background images, item images and sound files.
+This article explains the construction of typical GML-files. Also, you may need some background images, item images and sound files. A GIML file should have _.gml_ or _.giml_ as file ending and is built up on [JSON](https://json.org).
 
+## Contents
+* [[Introduction|GIML_Structure#Introduction]]  
 * [[Direct Links|GIML_Structure#Direct Links]]  
 * [[It's plain JSON|GIML_Structure#It's plain JSON]]  
 * [[Global Values|GIML_Structure#Global Values]]
@@ -12,6 +14,7 @@ This article explains the construction of typical GML-files. Also, you may need 
 * * [[Panel Buttons|GIML_Structure#Panel Buttons]]
 * [[Example File|GIML_Structure#Example File]]
 
+# Introduction
 The interpreter usually loads some values from a .gml-file. It then uses the directory of this file as base directory and loads all the other images and stuff seen from there.
 
 Those commands and values are created as is, when they are needed or could be used, and no warrantries given. ;)
