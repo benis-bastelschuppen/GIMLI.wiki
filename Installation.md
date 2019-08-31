@@ -29,4 +29,6 @@ On firefox you may need to fiddle in the settings.
 Go to _about:config_  
 Search for _security.fileuri.strict_origin_policy_ and set it to _false_  
 
-I only use Firefox for developing.
+I only use Firefox for developing.  
+
+Next: [[The GML structure|GIML_Structure]]
