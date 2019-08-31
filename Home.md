@@ -10,7 +10,7 @@ _You can refer to the documentation in the repository meanwhile._
 * [[Installation]]  
 * * [[CORS problems|Installation#CORS Problems]]  
 * * * [[Disabling CORS for local testing.|Installation#Disabling CORS for local testing]]
-* The GML structure
+* [[GML File Structure]]
 * * [[The root structure|GML_ROOT]]
 * * [[SOUNDS|GML_SOUNDS]]
 * * [[ROOMS|GML_ROOMS]]
