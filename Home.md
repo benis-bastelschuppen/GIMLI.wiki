@@ -3,6 +3,8 @@
 _This wiki is under construction, please be patient._
 _You can refer to the documentation in the repository meanwhile._
 
+You can read this wiki like a book: At the end of each page is a "Next"-link, so you can learn GML the...right way. :)
+
 ## Contents:  
 * [[What is GIML[i]?|Home#What is GIML[i]?]]
 * * [[A little example|Home#A little example]]
@@ -68,3 +70,5 @@ There is also a console system. This system is used for the scripts and you can 
 The big deal is really not so big: Instead of checking just a square for collision, like with a link-div or button, we check each item pixel for pixel if the mouse is over it. If the pixel is transparent, there is no collision. And with that little trick, we can throw images over images as links and (if the non-alpha pixels do not collide) without great effort, really fast produced.
 
 Example: I have a room image. I want to highlight something in that room, when the mouse is over it and something other, too. So, I just cut out the stuff with GIMP, make it on a new layer, with another color, and save only that layer as item image. Now I have an image THE SAME SIZE as the room image, but only with some 10 pixels which are not transparent. And there are other images like that, all "over each other". I do not have to care about the position of the items, because I can put the "whole" room sized images with just the relevant pixels ALL on position 0,0. That saves a lot of time, from the web designer view. And to save disk space, I can make the sizing and positioning later, If I really want to.
+
+Next: [[Installation]]
