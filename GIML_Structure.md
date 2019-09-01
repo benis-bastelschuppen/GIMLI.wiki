@@ -29,11 +29,15 @@ You can add a room name as key to your (HTML-)URL*. E.g.: _.../index.html?my_roo
 *As mentioned on other places, this is just a JavaScript-Prototype for the GIML-structure. You need to call _index.html_ in the _interpreter_-directory to get the interpreter "up and running". The GML-page will be loaded/called from inside the _index.html_ until GIML has native browser support. You need to modify the path to your GML in the _index.html_ right now, not "from outside" like in a "normal" URL call. But you can change the room from "outside", that is what this chapter is about. Also, it does not work very well right now, because the loading process maybe "intercepts" the direct link call.
 
 ## It's plain JSON
-GML files are written in the JSON format, so they can be loaded by just anything and are human readable and easy to edit.  
+GML files are written in the JSON format so they can be loaded by just anything and are human readable and easy to edit.  
 
-The scripts for the items are written in JavaScript which makes them compatible for all browsers. They will be loaded into the jBash-command structure to be used with the items. See the built-in _jump_ (GIMLI) and _link_ (jBash) commands.  
+The script-functions for the items are written in JavaScript which makes them compatible for all browsers. They will be loaded into the jBash-command structure to be used with the items. See the built-in _jump_ (GIMLI) and _link_ (jBash) commands.  
+
+That means, you register your JavaScript function into jBash and then use jBash for scripting.  
 
 All GIML command names will be converted to uppercase.  
 All jBash commands will be converted to lowercase.  
+
+Since Version 0.5.x, all scripts have to be in an array (_SCRIPT_-"event" in _ITEMS_ and _PANELS_). So you can use multible script lines. IF condition is in planning phase ;). All versions < 0.5 use ONE script line and no array.
 
 Next: [[Global values|GML_GLOBALS]]
