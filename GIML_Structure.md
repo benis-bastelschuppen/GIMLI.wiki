@@ -7,12 +7,12 @@ This article explains the construction of typical GML-files. Also, you may need 
 * [[Direct Links|GIML_Structure#Direct Links]]  
 * [[It's plain JSON|GIML_Structure#It's plain JSON]]  
 * [[Global Values|GML_GLOBALS]]
-* [[The Sounds|GIML_Structure#Sounds]]
-* [[The Locations/Rooms|GIML_Structure#Locations/Rooms]]
-* [[The Items|GIML_Structure#Items]]
-* [[The Panels|GIML_Structure#Panels]]
-* * [[Panel Buttons|GIML_Structure#Panel Buttons]]
-* [[Example File|GIML_Structure#Example File]]
+* [[The Sounds|GML_SOUNDS]]
+* [[The Locations/Rooms|GML_ROOMS]]
+* [[The Items|GML_ITEMS]]
+* [[The Panels|GML_PANELS]]
+* * [[Panel Buttons|GML_PANELS#Panel Buttons]]
+* [[Example File|GML_Example]]
 
 # Introduction
 The interpreter usually loads some values from a .gml-file. It then uses the directory of this file as base directory and loads all the other images and stuff seen from there.
