@@ -4,7 +4,7 @@ This is the most complex structure until now.
 
 An item has 3 images. You need to define at least one.  
 
-First there is the image which is shown, when there is no collision. This image will also be taken as collision image if none is given explicitly. You may omit this image if you set a collision image explicitly.
+First there is the image which is shown when there is no collision. This image will also be taken as collision image if none is given explicitly. You may omit this image if you set a collision image explicitly.
 
 Second, there is the mouseover image. This image will be shown when there is a collision with the mouse. You may omit this image.
 
