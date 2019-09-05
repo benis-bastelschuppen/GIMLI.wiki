@@ -30,4 +30,4 @@ You can create as much (single) item entries as you want. The parameters of an i
 <tr><td>SCALE</td><td>SCALEFACTOR</td><td>1.0</td><td>No</td><td>The scale factor applied to this item. Multiplied with the global and room scale factor.</td></tr>
 </table>
 
-Next: The [PANELS|GML_PANELS] structure
+Next: The [[PANELS|GML_PANELS]] structure
