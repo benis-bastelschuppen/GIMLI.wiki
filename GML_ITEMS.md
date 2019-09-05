@@ -28,3 +28,6 @@ You can create as much (single) item entries as you want. The parameters of an i
 <tr><td>ROOM</td><td>LOCATION</td><td>[empty array]</td><td>Array with the exact location of the item: _["room _name", x, y]_. X and Y can be omitted.</td></tr>
 <tr><td>DESCRIPTION</td><td>---</td><td>---</td><td>A description of the item. Not used yet.</td></tr>
 <tr><td>SCALE</td><td>SCALEFACTOR</td><td>1.0</td><td>The scale factor applied to this item. Multiplied with the global and room scale factor.</td></tr>
+</table>
+
+Next: The [PANELS|GML_PANELS] structure
