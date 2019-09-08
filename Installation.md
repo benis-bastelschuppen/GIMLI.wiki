@@ -2,6 +2,11 @@
 
 GIML is a markup language. It should not be installed. It should run natively with the browser. Until that happens, you can use this JavaScript prototype.
 
+This prototype has a fixed screen size of 640x480.  
+
+You could use just the GML parser ("plugin" may come later) for loading your own game structures.
+GIML can be used as multi-purpose game data structure.
+
 Just clone/download this project in a folder where you want and run it. See below.
 
 * It's written in pure JavaScript..  
