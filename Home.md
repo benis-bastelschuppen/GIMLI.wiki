@@ -22,6 +22,7 @@ This is the GIMLI test site up and running (to give you the right feeling just f
 * * [[ROOMS|GML_ROOMS]]
 * * [[ITEMS|GML_ITEMS]]
 * * [[PANELS|GML_PANELS]]
+* * [[Example File|GML_EXAMPLE]]
 * [[About]]  
 
 ## What is GIML[i]?
