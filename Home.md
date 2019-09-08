@@ -41,6 +41,8 @@ In short, a GML file contains some global variables, some locations with their o
 And since v0.5.x there are panels to show text and make dialogues/multiple choice decisions.
 There are no visible user characters included yet but you can browse a GML page somewhat like in the game "Myst".
 
+![GIMLI Demo Image 1](https://raw.githubusercontent.com/ben0bi/GIMLI/master/documentation/GIMLI_panel.png)
+
 Note that a GIML page runs on the client side. It does not need any PHP or NodeJS server stuff (right now) and no complex framework like Symfony is needed. Also, NO cookies are involved and no user login or other database stuff is needed on the core system.
 
 GML shall introduce a new way of making websites: More like a game and less like a book.
