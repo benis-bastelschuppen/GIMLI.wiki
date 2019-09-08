@@ -32,8 +32,8 @@ So, it is a markup language like HTML. This JavaScript-interpreter is just a pro
 
 Game induced means that there are images and the web page is interactive. It is not only text with some images beneath it, like a page of a book, but images with images on them which can be interactively used like in a point&click-adventure game.
 
-This is a typical (extra pixelated) GIMLI-page opened with this interpreter:
-![GIMLI Demo Image 1](documentation/GIMLI_image_1.png)
+This is a typical (extra pixelated) GIMLI-page opened with this interpreter:  
+![GIMLI Demo Image 1](https://raw.githubusercontent.com/ben0bi/GIMLI/master/documentation/GIMLI_image_1.png)
 
 For that, a GIML-page does not only contain one or more GML (alike HTML) files but also a file structure with much images put into there. The GML files only describe, how and when those images are loaded and placed, and what the items can do when there is a click.
 
