@@ -26,6 +26,7 @@ _As of after v0.6.00 I am thinking about making a standalone GML parser where yo
 * * [[ITEMS|GML_ITEMS]]
 * * [[PANELS|GML_PANELS]]
 * * [[Example File|GML_EXAMPLE]]
+* [[Scripting with GML|SCRIPTS]]
 * [[About]]  
 
 ## What is GIML[i]?
