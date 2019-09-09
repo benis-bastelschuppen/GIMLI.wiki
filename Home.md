@@ -77,10 +77,9 @@ They can yet only be played while clicking on an item but it is planned to make 
 
 * And last but not least there are PANELS. PANELS are meant to show text and create dialogues or other informational blocks of text. A Panel has some text on the upper side and some buttons on the bottom to click on. PANELS can be shown by clicking on an ITEM.
 
-* Scripts are made up of commands for the [jBash-console](https://github.com/ben0bi/jBash) system. You can easily add new commands with JavaScript functions to execute.
+* Scripts are made up of commands for the [jBash-console](https://github.com/ben0bi/jBash) system. You can easily add new commands with JavaScript functions to execute. All this script commands can also be directly executed in the console window of the interpreter.
 
-There is also a console system. This system is used for the scripts and you can extend it to your needs with new commands.
-
+## The "big" difference to HTML
 The big deal is really not so big: Instead of checking just a square for collision, like with a link-div or button, we check each item pixel for pixel if the mouse is over it. If the pixel is transparent, there is no collision. And with that little trick, we can throw images over images as links and (if the non-alpha pixels do not collide) without great effort, really fast produced.
 
 Example: I have a room image. I want to highlight something in that room, when the mouse is over it and something other, too. So, I just cut out the stuff with GIMP, make it on a new layer, with another color, and save only that layer as item image. Now I have an image THE SAME SIZE as the room image, but only with some 10 pixels which are not transparent. And there are other images like that, all "over each other". I do not have to care about the position of the items, because I can put the "whole" room sized images with just the relevant pixels ALL on position 0,0. That saves a lot of time, from the web designer view. And to save disk space, I can make the sizing and positioning later, If I really want to.
