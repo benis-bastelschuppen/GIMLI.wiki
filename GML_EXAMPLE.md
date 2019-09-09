@@ -98,6 +98,6 @@ Then, the _ITEM_ array with two items is created. The _About Sign_ will open the
 
 Then comes the _SOUNDS_ array and after that the _PANELS_ array.
 
-Note that EVERY ARRAY ENTRY MUST HAVE AN INTERN NAME! This name must be unique in the given array, also counting the members of other files.
+Note that EVERY ARRAY ENTRY except for the panel buttons MUST HAVE AN INTERN NAME! This name must be unique in the given array, also counting the members of other files.
 
 Next: [[Scripting with GML|SCRIPTS]]
