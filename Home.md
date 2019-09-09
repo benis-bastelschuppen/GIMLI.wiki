@@ -1,4 +1,5 @@
 # GIML[i] Documentation
+## Game Induced Markup Language [interpreter]
 
 _This wiki is under construction, please be patient._
 _You can refer to the documentation in the repository meanwhile._
