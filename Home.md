@@ -77,6 +77,8 @@ They can yet only be played while clicking on an item but it is planned to make 
 
 * And last but not least there are PANELS. PANELS are meant to show text and create dialogues or other informational blocks of text. A Panel has some text on the upper side and some buttons on the bottom to click on. PANELS can be shown by clicking on an ITEM.
 
+* Scripts are made up of commands for the [jBash-console](https://github.com/ben0bi/jBash) system. You can easily add new commands with JavaScript functions to execute.
+
 There is also a console system. This system is used for the scripts and you can extend it to your needs with new commands.
 
 The big deal is really not so big: Instead of checking just a square for collision, like with a link-div or button, we check each item pixel for pixel if the mouse is over it. If the pixel is transparent, there is no collision. And with that little trick, we can throw images over images as links and (if the non-alpha pixels do not collide) without great effort, really fast produced.
