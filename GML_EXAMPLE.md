@@ -96,7 +96,7 @@ After that comes the _LOCATIONS_ array. Two rooms will be created there, the "St
 
 Then, the _ITEM_ array with two items is created. The _About Sign_ will open the PANEL given below, and the _A Door_ item will jump to the "Second Room". The scripts executed will be explained in the next section.
 
-Then comes the _SOUNDS_ array and after that the _PANELS_ array.
+Then comes the _SOUNDS_ array with one sound and after that the _PANELS_ array with one panel in it. The panel has two buttons. One of them just hides the panel, the other one opens the github website.
 
 Note that EVERY ARRAY ENTRY except for the panel buttons MUST HAVE AN INTERN NAME! This name must be unique in the given array, also counting the members of other files.
 
