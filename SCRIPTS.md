@@ -9,6 +9,9 @@ Use _man commandname_ to see a manual for the given command _commandname_.
 This is a screenshot of the console just after loading the start-room:
 ![GIMLI Demo Image 1](https://raw.githubusercontent.com/ben0bi/GIMLI/master/documentation/GIMLI_console.png)
 
+Note that this is a pre-0.6.00 version where the loading process is a little wrong. You see that in the lines:
+_"Issuing after load function..."_, which is BEFORE _"All GMLs loaded."_ It should wait for the loading, which it does after 0.6.00.
+
 # Adding your own commands.
 
 (TODO) Short: Just make a javascript function with one parameter, add it to jBash and call the jBash-command for it in the "SCRIPT" tag of your item or panel. Only global functions just right now. jBash commands can have several parameters separated by space. All parameters are given as a whole string to your function. They are described here in uppercase letters but converted to lowercase letters in the jBash-system.
