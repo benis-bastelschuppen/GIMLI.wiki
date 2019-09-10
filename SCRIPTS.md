@@ -6,6 +6,9 @@ Use _cmd_ to see all the registered commands.
 
 Use _man commandname_ to see a manual for the given command _commandname_.  
 
+This is a screenshot of the console just after loading the start-room:
+![GIMLI Demo Image 1](https://raw.githubusercontent.com/ben0bi/GIMLI/master/documentation/GIMLI_console.png)
+
 # Adding your own commands.
 
 (TODO) Short: Just make a javascript function with one parameter, add it to jBash and call the jBash-command for it in the "SCRIPT" tag of your item or panel. Only global functions just right now. jBash commands can have several parameters separated by space. All parameters are given as a whole string to your function. They are described here in uppercase letters but converted to lowercase letters in the jBash-system.
