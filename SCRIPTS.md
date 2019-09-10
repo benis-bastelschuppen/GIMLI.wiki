@@ -19,3 +19,4 @@ Those are the predefined commands exclusively made for GML. There are some other
     JUMP
     LINK
     PANEL
+    ITEM
