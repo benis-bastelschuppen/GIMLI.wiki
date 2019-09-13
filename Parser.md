@@ -2,7 +2,7 @@ As of v0.7.0, the parser and the interpreter are separated.
 
 The main functionality of the parser is to load in additional files and execute your main function after all the files were loaded. While loading, all registered parsers will parse "the shit" out of your files.
 
-As mentioned, the parser structure can hold your own individual parsers. For that, you need to create a class and add the functions _parseGML(json, rootPath)_ to it. Then you register your parser in the _GMLParser_ module and load your files.
+As mentioned, the parser structure can hold your own individual parsers. For that, you need to create a class and add the function _parseGML(json, rootPath)_ to it. Then you register your parser in the _GMLParser_ module and load your files.
 
 You can add all the standard GML-parsers: ROOMS, ITEMS, SOUNDS and PANELS. They are NOT added automatically so you can define your own data structures.
 
