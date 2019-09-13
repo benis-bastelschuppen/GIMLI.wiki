@@ -8,6 +8,8 @@ You can add all the standard GML-parsers: ROOMS, ITEMS, SOUNDS and PANELS. They 
 
 You will get your data out of the parser you write. That means, you parse the json data into variables which you define in your parser.
 
+Remember that all the json variable names will be converted to UPPERCASE letters!
+
 Here is an example:
 
 <pre>
@@ -22,12 +24,19 @@ var myParser = function()
       // example:
       if(__defined(json['VALUE1']) // check if the value is defined.
          this.value1 = json['VALUE1'];
+      if(__defined(json['VALUE2'])
+         this.value2.push(json['VALUE2']);
    }
 }
 </pre>
 
 Ok. This is our own parser which gets the _value1_ out of the global structure.
 You need to go into your structures "by yourself". You ever get the whole file structure to the parser.
+
+Value1 will be overwritten with each file that defines a _value1_.  
+Value2 will be collected with each file that defines a _value2_.  
+After the parser has loaded and parsed all files, there is just one _value1_ with the value given in the last loaded file.  
+But there may be more than one _value2_ because they were collected in an array. Just to note.  
 
 Now we load a GML file and get the _value1_ for example purposes.
 
