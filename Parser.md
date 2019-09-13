@@ -2,7 +2,7 @@ As of v0.7.0, the parser and the interpreter are separated.
 
 The main functionality of the parser is to load in additional files (defined in your main file and also in that additional files*) and execute your main function after all the files were loaded. While loading, all registered parsers will parse "the shit" out of your files.
 
-<small>*like: index.gml loads floor.gml and floor.gml loads bedroom.gml and kitchen.gml. bedroom.gml also loads secondbathroom.gml...etc.</small>
+_*like: index.gml loads floor.gml and floor.gml loads bedroom.gml and kitchen.gml. bedroom.gml also loads secondbathroom.gml...etc._
 
 As mentioned, the parser structure can hold your own individual parsers. For that, you need to create a class and add the function _parseGML(json, rootPath)_ to it. Then you register your parser in the _GMLParser_ module and load your files.
 
