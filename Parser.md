@@ -65,14 +65,14 @@ PARSEGMLFILE("myFile.gml", new function()
    });
 </pre>
 
-You can also define "items" of array members with their own parseGML function. Value2 would be such an item. It would be added like this:
+You can also define "items" of array members with their own parseGML function. Using Value2 like above would need you to make a new file for each value2. Rather use arrays with "items" (of value2-s). It would be added like this:
 
 <pre>
 var item = function()
 {
-   ...
+   ..
    this.parseGML(json, rootPath)
-   {...}
+   {..}
 }
 
 var myParser = function()
@@ -80,11 +80,11 @@ var myParser = function()
   this.itemArray = [];
   this.parseGML = function(json, rootPath)
   {
-    ...
+    ..
     // here, ARRAY is an array with some items which have their own values.
     if(__defined(json["ARRAY"]))
     {
-      for(var i=0;i<json["ARRAY"].length;i++)
+      for(var i=0;i &lt; json["ARRAY"].length;i++)
       {
          var itm= new item();
          itm.parseGML(json["ARRAY"][i]);
