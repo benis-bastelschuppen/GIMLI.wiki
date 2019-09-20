@@ -1,9 +1,9 @@
 As of v0.7.0, the parser and the interpreter are separated.
 
 This is the file structure and in which order to incorporate them:
-* gml-parser.js -> you can use this standalone for your own independent projects.
-  * gml-standard-parser.js -> you can use this with gml-parser.jse for your own independent GIML-interpreter or game.
-    * gml-interpreter.js -> this actual interpreter which runs on [ben0bi.dlinkddns.com](http://ben0bi.dlinkddns.com)
+* _gml-parser.js_ -> you can use this parser standalone for your own independent projects.
+  * _gml-standard-parser.js_ -> you can use this with gml-parser.jse for your own independent GIML-interpreter or game.
+    * _gml-interpreter.js_ -> this actual interpreter which runs on [ben0bi.dlinkddns.com](http://ben0bi.dlinkddns.com)
 
 _Parser is currently in development on another project. Please be patient._
 
