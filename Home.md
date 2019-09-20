@@ -85,6 +85,8 @@ They can yet only be played while clicking on an item but it is planned to make 
 
 ## NEW: Standalone Parser
 If you just want to use the parser for loading your own data structures, just go with it (version >= 0.7.0)
-and jump to the [[Parser]]-section. _This is completely new and not yet included. Parser also needs external functions like defined() and log() and loadJSON(), which need to be incorporated first._
+and jump to the [[Parser]]-section.  
+
+_This is completely new and not yet included. Parser also needs external functions like defined() and log() and loadJSON(), which need to be incorporated first._  
 
 Next: [[Installation]]
