@@ -1,12 +1,16 @@
 As of v0.7.0, the parser and the interpreter are separated.
 
+_Parser is currently in development on another project. Please be patient._
+
 The main functionality of the parser is to load in additional files (defined in your main file and also in that additional files*) and execute your main function after all the files were loaded. While loading, all registered parsers will parse "the shit" out of your files.
 
 _*like: index.gml loads floor.gml and floor.gml loads bedroom.gml and kitchen.gml. bedroom.gml also loads secondbathroom.gml...etc._
 
-As mentioned, the parser structure can hold your own individual parsers. For that, you need to create a class and add the function _parseGML(json, rootPath)_ to it. Then you register your parser in the _GMLParser_ module and load your files.
+As mentioned, the parser structure can hold your own individual parsers. For that, you need to create a class and add the functions _parseGML(json, rootPath)_ and _clear()_ to it. Then you register your parser in the _GMLParser_ module and load your files.
 
 You can add all the standard GML-parsers: ROOMS, ITEMS, SOUNDS and PANELS. They are NOT added automatically so you can define your own data structures.
+
+You can use the given rootPath for parsing relative paths out of the json and converting them to absolute paths.
 
 You will get your data out of the parser you write. That means, you parse the json data into variables which you define in your parser.
 
@@ -54,4 +58,34 @@ PARSEGMLFILE("myFile.gml", new function()
        // and here is your value1, just get the parser with the name given above:
        var value1 = GMLParser.getParser("MYPARSER").value1;
    });
+</pre>
+
+You can also define "items" of array members with their own parseGML function. Value2 would be such an item. It would be added like this:
+
+<pre>
+var item = function()
+{
+   ...
+   this.parseGML(json, rootPath)
+   {...}
+}
+
+var myParser = function()
+{
+  this.itemArray = [];
+  this.parseGML = function(json, rootPath)
+  {
+    ...
+    // here, ARRAY is an array with some items which have their own values.
+    if(__defined(json["ARRAY"]))
+    {
+      for(var i=0;i<json["ARRAY"].length;i++)
+      {
+         var itm= new item();
+         itm.parseGML(json["ARRAY"][i]);
+         this.itemArray.push(itm);
+      }
+    }
+  }
+}
 </pre>
