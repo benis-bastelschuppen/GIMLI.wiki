@@ -13,6 +13,7 @@ This is the GIMLI test site up and running (to give you the right feeling just f
 _As of after v0.6.00 I am thinking about making a standalone GML parser where you can get the data for your own game which is made in Unity or something other which uses JavaScript. GML can then serve as multi-purpose-game-data structure. You could then just parse all GMLs and get your desired array...or something like that. I am also thinking of including tilesets and tilemaps (maps made up with tiles from a tileset). Just for your information, stay tuned. :)_
 
 ## Contents:  
+* [[Coming Up: The Parser|Parser]]
 * [[What is GIML[i]?|Home#What is GIML[i]?]]
 * * [[A little example|Home#A little example]]
 * * [[GML structures (overview)|Home#GML structures]]
@@ -36,6 +37,8 @@ GIMLI is short for "Game Induced Markup Language Interpreter" and is also the na
 So, it is a markup language like HTML. This JavaScript-interpreter is just a prototype to show the functionality of a GIML-page. I would like to have a real GIML-Browser in the end, maybe a fork of the FireFox-Browser which natively understands the GML, so that there has to be no html web page "around" it like now.
 
 Game induced means that there are images and the web page is interactive. It is not only text with some images beneath it, like a page of a book, but images with images on them which can be interactively used like in a point&click-adventure game.
+
+As of version 0.7.00, there is a standalone [[Parser]]. GML and the interpreter are completely optional for that - you can get your own data out of it for your own purposes. The benefit of this parser is, that you can incorporate "header-files" into your structure and if you code it right, you can make almost the whole game(-structure) only with gml files.
 
 This is a typical (extra pixelated) GIMLI-page opened with this interpreter:  
 ![GIMLI Demo Image 1](https://raw.githubusercontent.com/ben0bi/GIMLI/master/documentation/GIMLI_image_1.png)
