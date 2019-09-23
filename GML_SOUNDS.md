@@ -37,6 +37,8 @@ Each item in this array has the following entries:
 <tr><td>***</td><td>duration</td></tr>
 </table>
 
+The _folder_-variable contains the FULL path while the FOLDER-tag in GML contains a relative path.
+
 ** The audio data loaded from the FILE-name (in the interpreter).  
 *** The duration of this audio file. (Calculated in the interpreter.)
 
