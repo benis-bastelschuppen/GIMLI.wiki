@@ -15,4 +15,24 @@ Optional parameters have a default value.
 <tr><td>PANELS</td><td>---</td><td>[empty array]</td><td>Array containing all panels. A panel is a text box with several buttons to choose from. See [[PANELS|GML_PANELS]].</td></tr>
 </table>
 
+## Globals in code
+
+As of version 0.7.0, each GML structure has its own parser.
+
+The parser for the globals is GMLParser_GLOBAL.
+
+Add the parser to your project with:  
+'GMLParser.addParser("GLOBAL",new GMLParser_GLOBAL());'
+
+Get the parser for getting values:
+'var globals = GMLParser.getParser("GLOBAL");'
+
+These are the values and how to get them in the parser:
+<table>
+<tr><td>GML Name</td><td>Parser value/function (globals.X)</td></tr>
+<tr><td>INTERN</td><td>getIntern()</td></tr>
+<tr><td>STARTROOM / STARTLOCATION</td><td>startRoomIntern</td></tr>
+<tr><td>***</td><td>actualRoomIntern</td></tr>
+<tr><td>SCALEFACTOR / SCALE</td><td>scaleFactor</td></tr>
+</table>
 Next: [[SOUNDS structure|GML_SOUNDS]]
