@@ -26,9 +26,8 @@ Get the parser for getting values:
 `var sounds = GMLParser.getParser("SOUNDS").sounds;`  
 
 As you see, you get the sounds-array from the "SOUNDS" parser.  
-Each item in this array has the following entries:  
 
-These are the values and how to get them in the parser:  
+Each item in this array has the following entries:  
 <table>
 <tr><td>GML Name</td><td>Parser value/function (sounds[x].Y)</td></tr>
 <tr><td>INTERN</td><td>getIntern()</td></tr>
