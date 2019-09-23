@@ -84,9 +84,8 @@ They can yet only be played while clicking on an item but it is planned to make 
 * Scripts are made up of commands for the [jBash-console](https://github.com/ben0bi/jBash) system. You can easily add new commands with JavaScript functions to execute. All this script commands can also be directly executed in the console window of the interpreter.
 
 ## NEW: Standalone Parser
-If you just want to use the parser for loading your own data structures, just go with it (version >= 0.7.0)
-and jump to the [[Parser]]-section.  
+If you want to use the parser for loading your own data structures, just go with it (version >= 0.7.0) and jump to the [[Parser]]-section.  
 
-_This is completely new and not yet included. Parser also needs external functions like defined() and log() and loadJSON(), which need to be incorporated first._  
+_This is completely new. Parser also needs external functions like defined() and log() and loadJSON() right now, which need to be incorporated first. Stay tuned._  
 
 Next: [[Installation]]
