@@ -22,10 +22,10 @@ As of version 0.7.0, each GML structure has its own parser.
 The parser for the globals is GMLParser_GLOBAL.
 
 Add the parser to your project with:  
-'GMLParser.addParser("GLOBAL",new GMLParser_GLOBAL());'
+`GMLParser.addParser("GLOBAL",new GMLParser_GLOBAL());`
 
-Get the parser for getting values:
-'var globals = GMLParser.getParser("GLOBAL");'
+Get the parser for getting values:  
+`var globals = GMLParser.getParser("GLOBAL");`  
 
 These are the values and how to get them in the parser:
 <table>
@@ -35,4 +35,7 @@ These are the values and how to get them in the parser:
 <tr><td>***</td><td>actualRoomIntern</td></tr>
 <tr><td>SCALEFACTOR / SCALE</td><td>scaleFactor</td></tr>
 </table>
+
+*** actualRoomIntern is the intern name of the actual displayed room and will be equal to startRoomIntern at startup if there is no other room given in the url.  
+
 Next: [[SOUNDS structure|GML_SOUNDS]]
