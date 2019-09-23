@@ -13,4 +13,32 @@ Create an array named _SOUNDS_ in your GML structure and fill it with entries co
 <tr><td>FOLDER</td><td>---</td><td>---</td><td>(OPTIONAL Parameter) The directory containing the sound file. Seen from the directory of "this" GML-file.</tr></td>
 </table>
 
+## Sounds in code
+
+As of version 0.7.0, each GML structure has its own parser.
+
+The parser for the globals is GMLParser_SOUNDS.
+
+Add the parser to your project with:  
+`GMLParser.addParser("SOUNDS",new GMLParser_SOUNDS());`
+
+Get the parser for getting values:  
+`var sounds = GMLParser.getParser("SOUNDS").sounds;`  
+
+As you see, you get the sounds-array from the "SOUNDS" parser.  
+Each item in this array has the following entries:  
+
+These are the values and how to get them in the parser:  
+<table>
+<tr><td>GML Name</td><td>Parser value/function (sounds[x].Y)</td></tr>
+<tr><td>INTERN</td><td>getIntern()</td></tr>
+<tr><td>FILE</td><td>soundFile</td></tr>
+<tr><td>FOLDER</td><td>folder</td></tr>
+<tr><td>**</td><td>audio</td></tr>
+<tr><td>***</td><td>duration</td></tr>
+</table>
+
+** The audio data loaded from the FILE-name (in the interpreter).  
+*** The duration of this audio file. (Calculated in the interpreter.)
+
 Next: [[The LOCATIONS structure|GML_ROOMS]]
