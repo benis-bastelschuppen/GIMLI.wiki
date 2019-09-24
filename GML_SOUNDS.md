@@ -17,7 +17,7 @@ Create an array named _SOUNDS_ in your GML structure and fill it with entries co
 
 As of version 0.7.0, each GML structure has its own parser.
 
-The parser for the globals is GMLParser_SOUNDS.
+The parser for the sounds is GMLParser_SOUNDS.
 
 Add the parser to your project with:  
 `GMLParser.addParser("SOUNDS",new GMLParser_SOUNDS());`
