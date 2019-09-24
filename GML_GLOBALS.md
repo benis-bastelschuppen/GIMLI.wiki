@@ -15,7 +15,9 @@ Optional parameters have a default value.
 <tr><td>PANELS</td><td>---</td><td>[empty array]</td><td>Array containing all panels. A panel is a text box with several buttons to choose from. See [[PANELS|GML_PANELS]].</td></tr>
 </table>
 
-## Globals in code
+Next: The [[SOUNDS|GML_SOUNDS]] structure  
+
+## Developer: Globals in code
 
 As of version 0.7.0, each GML structure has its own parser.
 
