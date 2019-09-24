@@ -42,4 +42,4 @@ The _folder_-variable contains the FULL path while the FOLDER-tag in GML contain
 ** The audio data loaded from the FILE-name (in the interpreter).  
 *** The duration of this audio file. (Calculated in the interpreter.)
 
-Next: [[The LOCATIONS structure|GML_ROOMS]]
+Next: The [[LOCATIONS|GML_ROOMS]] structure
