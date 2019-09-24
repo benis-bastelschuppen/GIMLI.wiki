@@ -38,4 +38,4 @@ These are the values and how to get them in the parser:
 
 *** actualRoomIntern is the intern name of the actual displayed room and will be equal to startRoomIntern at startup if there is no other room given in the url.  
 
-Next: [[SOUNDS structure|GML_SOUNDS]]
+Next: The [[SOUNDS|GML_SOUNDS]] structure
