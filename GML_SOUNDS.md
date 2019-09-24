@@ -13,7 +13,9 @@ Create an array named _SOUNDS_ in your GML structure and fill it with entries co
 <tr><td>FOLDER</td><td>---</td><td>---</td><td>(OPTIONAL Parameter) The directory containing the sound file. Seen from the directory of "this" GML-file.</tr></td>
 </table>
 
-## Sounds in code
+Next: The [[LOCATIONS|GML_ROOMS]] structure  
+
+## Developer: Sounds in code
 
 As of version 0.7.0, each GML structure has its own parser.
 
