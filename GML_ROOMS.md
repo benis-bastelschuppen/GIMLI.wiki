@@ -14,6 +14,8 @@ Create an array named _ROOMS_ or _LOCATIONS_ in your GML structure and fill it w
 <tr><td>SCALE</td><td>SCALEFACTOR</td><td>1.0</td><td>The scale factor applied to this rooms images and items. Multiplied with the global scale factor.</td><td>No</td></tr>
 </table>  
 
+Next: The [[ITEMS|GML_ITEMS]] structure  
+
 ## Developer: Rooms in code
 
 As of version 0.7.0, each GML structure has its own parser.
