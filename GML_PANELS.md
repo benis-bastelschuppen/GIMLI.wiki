@@ -68,6 +68,6 @@ Every button in the _buttons_-array of an item has the following values.
 <tr><td>DELAY</td><td>soundDelay</td></tr>
 </table>
 
-The intern name of a button is not really used and does not even have to be unique because it belongs to a specific panel.
+The intern name of a button is not really used and does not even have to be unique because it belongs to a specific panel in code and not to a global array.
 
 Next: A [[GML-Example|GML_EXAMPLE]] (Scripts will be explained after that.)
