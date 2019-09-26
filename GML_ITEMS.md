@@ -42,13 +42,13 @@ Add the parser to your project with:
 `GMLParser.addParser("ITEMS",new GMLParser_ITEMS());`
 
 Get the parser for getting values:  
-`var rooms = GMLParser.getParser("ITEMS").items;`  
+`var items = GMLParser.getParser("ITEMS").items;`  
 
 As you see, you get the items-array from the "ITEMS" parser.  
 
 Each item in this array has the following entries:  
 <table>
-<tr><td>GML Name</td><td>Parser value/function (rooms[x].Y)</td></tr>
+<tr><td>GML Name</td><td>Parser value/function (items[x].Y)</td></tr>
 <tr><td>INTERN</td><td>getIntern()</td></tr>
 <tr><td>**</td><td>getUniqueID()</td></tr>
 <tr><td>***</td><td>myDiv</td></tr>
