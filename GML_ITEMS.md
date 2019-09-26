@@ -31,3 +31,5 @@ You can create as much (single) item entries as you want. The parameters of an i
 </table>
 
 Next: The [[PANELS|GML_PANELS]] structure
+
+Next: The [[PANELS|GML_PANELS]] structure
