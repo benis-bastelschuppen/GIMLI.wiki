@@ -28,3 +28,50 @@ Those are the values for a button:
 </table>
 
 Next: A [[GML-Example|GML_EXAMPLE]] (Scripts will be explained after that.)
+
+## Developer: Panels in code
+
+As of version 0.7.0, each GML structure has its own parser.
+
+The parser for the panels is GMLParser_PANELS.
+
+Add the parser to your project with:  
+`GMLParser.addParser("PANELS",new GMLParser_PANELS());`
+
+Get the parser for getting values:  
+`var panels = GMLParser.getParser("PANELS").panels;`  
+
+As you see, you get the panels-array from the "PANELS" parser.  
+
+Each item in this array has the following entries:  
+<table>
+<tr><td>GML Name</td><td>Parser value/function (panels[x].Y)</td></tr>
+<tr><td>INTERN</td><td>getIntern()</td></tr>
+<tr><td>**</td><td>getUniqueID()</td></tr>
+<tr><td>***</td><td>myDiv</td></tr>
+<tr><td>NAME</td><td>itemName</td></tr>
+<tr><td>FOLDER</td><td>folder</td></tr>
+<tr><td>DESCRIPTION</td><td>description</td></tr>
+<tr><td>SCALE / SCALEFACTOR</td><td>scaleFactor<br />getScaleFactor(outerscale)</td></tr>
+<tr><td>IMAGE</td><td>imageFile</td></tr>
+<tr><td>OVERIMAGE</td><td>overImageFile</td></tr>
+<tr><td>COLLISIONIMAGE</td><td>collisionImageFile</td></tr>
+<tr><td>LOCATION</td><td>posLocation<br />posX<br />posY<br /></td></tr>
+<tr><td>SCRIPTS / ONCLICK</td><td>scripts_click</td></tr>
+<tr><td>SOUND</td><td>clickSound</td></tr>
+<tr><td>DELAY</td><td>soundDelay</td></tr>
+<tr><td>***1</td><td>collisionDataContext</td></tr>
+<tr><td>***2</td><td>collisionWidth</td></tr>
+<tr><td>***3</td><td>collisionHeight</td></tr>
+<tr><td>***4</td><td>collisionScaleFactor</td></tr>
+<tr><td>***5</td><td>isCollisionLoaded()</td></tr>
+<tr><td>***6</td><td>setCollisionLoaded(set)</td></tr>
+</table>
+
+The _folder_-variable contains the FULL path while the FOLDER-tag in GML contains a relative path.
+
+** The unique id is created by code and used for DOM processing.  
+*** myDiv contains the DOM data and will be created outside.  
+***1-6 use this variables and functions for the collision stuff in your interpreter. This values need to be set from outside.
+
+Next: A [[GML-Example|GML_EXAMPLE]] (Scripts will be explained after that.)
