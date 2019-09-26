@@ -47,31 +47,27 @@ Each item in this array has the following entries:
 <table>
 <tr><td>GML Name</td><td>Parser value/function (panels[x].Y)</td></tr>
 <tr><td>INTERN</td><td>getIntern()</td></tr>
-<tr><td>**</td><td>getUniqueID()</td></tr>
-<tr><td>***</td><td>myDiv</td></tr>
-<tr><td>NAME</td><td>itemName</td></tr>
 <tr><td>FOLDER</td><td>folder</td></tr>
-<tr><td>DESCRIPTION</td><td>description</td></tr>
-<tr><td>SCALE / SCALEFACTOR</td><td>scaleFactor<br />getScaleFactor(outerscale)</td></tr>
-<tr><td>IMAGE</td><td>imageFile</td></tr>
-<tr><td>OVERIMAGE</td><td>overImageFile</td></tr>
-<tr><td>COLLISIONIMAGE</td><td>collisionImageFile</td></tr>
-<tr><td>LOCATION</td><td>posLocation<br />posX<br />posY<br /></td></tr>
-<tr><td>SCRIPTS / ONCLICK</td><td>scripts_click</td></tr>
-<tr><td>SOUND</td><td>clickSound</td></tr>
-<tr><td>DELAY</td><td>soundDelay</td></tr>
-<tr><td>***1</td><td>collisionDataContext</td></tr>
-<tr><td>***2</td><td>collisionWidth</td></tr>
-<tr><td>***3</td><td>collisionHeight</td></tr>
-<tr><td>***4</td><td>collisionScaleFactor</td></tr>
-<tr><td>***5</td><td>isCollisionLoaded()</td></tr>
-<tr><td>***6</td><td>setCollisionLoaded(set)</td></tr>
+<tr><td>TEXT</td><td>text</td></tr>
+<tr><td>BUTTONS</td><td>buttons</td></tr>
+<tr><td>**</td><td>panelDiv</td></tr>
 </table>
 
 The _folder_-variable contains the FULL path while the FOLDER-tag in GML contains a relative path.
 
-** The unique id is created by code and used for DOM processing.  
-*** myDiv contains the DOM data and will be created outside.  
-***1-6 use this variables and functions for the collision stuff in your interpreter. This values need to be set from outside.
+** panelDiv contains the DOM data and will be created outside.  
+
+Every button in the _buttons_-array of an item has the following values.
+
+<table>
+<tr><td>GML Name</td><td>Parser value/function (panels[x].Y)</td></tr>
+<tr><td>INTERN</td><td>getIntern()</td></tr>
+<tr><td>TEXT</td><td>buttonText</td></tr>
+<tr><td>SCRIPTS / ONCLICK</td><td>buttonFunctions</td></tr>
+<tr><td>SOUND</td><td>clickSound</td></tr>
+<tr><td>DELAY</td><td>soundDelay</td></tr>
+</table>
+
+The intern name of a button is not really used and does not even have to be unique because it belongs to a specific panel.
 
 Next: A [[GML-Example|GML_EXAMPLE]] (Scripts will be explained after that.)
