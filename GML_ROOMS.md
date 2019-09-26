@@ -14,4 +14,30 @@ Create an array named _ROOMS_ or _LOCATIONS_ in your GML structure and fill it w
 <tr><td>SCALE</td><td>SCALEFACTOR</td><td>1.0</td><td>The scale factor applied to this rooms images and items. Multiplied with the global scale factor.</td><td>No</td></tr>
 </table>  
 
+## Developer: Rooms in code
+
+As of version 0.7.0, each GML structure has its own parser.
+
+The parser for the rooms is GMLParser_ROOMS.
+
+Add the parser to your project with:  
+`GMLParser.addParser("ROOMS",new GMLParser_ROOMS());`
+
+Get the parser for getting values:  
+`var rooms = GMLParser.getParser("ROOMS").rooms;`  
+
+As you see, you get the rooms-array from the "ROOMS" parser.  
+
+Each item in this array has the following entries:  
+<table>
+<tr><td>GML Name</td><td>Parser value/function (rooms[x].Y)</td></tr>
+<tr><td>INTERN</td><td>getIntern()</td></tr>
+<tr><td>NAME</td><td>roomName</td></tr>
+<tr><td>FOLDER</td><td>folder</td></tr>
+<tr><td>SCALE / SCALEFACTOR</td><td>getScaleFactor(outerscale)<br />setScaleFactor(newscale)</td></tr>
+<tr><td>BGIMAGE</td><td>bgImageFile</td></tr>
+</table>
+
+The _folder_-variable contains the FULL path while the FOLDER-tag in GML contains a relative path.
+
 Next: The [[ITEMS|GML_ITEMS]] structure
