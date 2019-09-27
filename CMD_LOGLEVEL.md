@@ -1,0 +1,18 @@
+# LOGLEVEL (jBash-command)
+
+* Prints out the loglevel if you give no parameter.
+* Sets the loglevel from a 0 to 4 if you give a number as parameter.
+
+Each higher number will also log all lower numbered log messages.  
+
+## Loglevels:    
+
+* 0 = User Messages  
+* 1 = Errors
+* 2 = Warnings
+* 3 = Debug Messages
+* 4 = Verbose Debug Messages (moved from debug to verbose after developing the code.)
+
+## Example
+`loglevel`
+`loglevel 3`
