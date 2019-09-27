@@ -13,6 +13,6 @@ Each higher number will also log all lower numbered log messages.
 * 3 = Debug Messages
 * 4 = Verbose Debug Messages (moved from debug to verbose after developing the code.)
 
-## Example
-`loglevel`
+## Examples
+`loglevel`  
 `loglevel 3`
