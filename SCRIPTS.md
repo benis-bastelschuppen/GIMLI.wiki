@@ -24,9 +24,11 @@ Some scripting commands are made for using as one-liner like e.g. "panel mypanel
 
 Those are the predefined commands exclusively made for GML. There are some others from jBash. You can see a list with all commands in the console with the "cmd"-command and look up the definition with the "man"-command.
 
+* [[LOGLEVEL|CMD_LOGLEVEL]] - Control the output in the console with this command.
 * [[SHOW|CMD_SHOW]] - Show debug info about something.
 * [[JUMP|CMD_JUMP]] - Load another room.
 * [[LINK|CMD_LINK]] - Load another website.
 * [[PANEL|CMD_PANEL]] - Some functionalities concerning the panels. Used to show a panel.
 * [[ITEM|CMD_ITEM]] - Some functionalities concerning the items.
-* [[LOGLEVEL|CMD_LOGLEVEL]] - Control the output in the console with this command.
+
+Next: The [[loglevel|CMD_LOGLEVEL]] command.
