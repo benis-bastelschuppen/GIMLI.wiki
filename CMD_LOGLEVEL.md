@@ -15,4 +15,6 @@ Each higher number will also log all lower numbered log messages.
 
 ## Examples
 `loglevel`  
-`loglevel 3`
+`loglevel 3`  
+
+Next: The [[show|CMD_SHOW]] command.
