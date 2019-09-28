@@ -6,7 +6,7 @@ Use this command to show debug information about the loaded GML structures.
 
 You then get a list with all entries in that structure.  
 
-Show debug information about a specific entry with _item x_, _room x_, _panel x_ or _sound x_,
+* Show debug information about a specific entry with _item x_, _room x_, _panel x_ or _sound x_,
 where _x_ is the id given in the list or the intern name given in the list.
 
 Short:  
