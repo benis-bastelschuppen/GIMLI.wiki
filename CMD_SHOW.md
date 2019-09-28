@@ -22,4 +22,4 @@ For a specific entry, use the id or intern name of your entry and leave the _s_ 
 `show panels`  
 `show rooms`  
 
-Next: The [[show|CMD_SHOW]] command.
+Next: The [[jump|CMD_JUMP]] command.
