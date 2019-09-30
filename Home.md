@@ -13,7 +13,7 @@ This is the GIMLI test site up and running (to give you the right feeling just f
 _As of after v0.6.00 I am thinking about making a standalone GML parser where you can get the data for your own game which is made in Unity or something other which uses JavaScript. GML can then serve as multi-purpose-game-data structure. You could then just parse all GMLs and get your desired array...or something like that. I am also thinking of including tilesets and tilemaps (maps made up with tiles from a tileset). Just for your information, stay tuned. :)_
 
 ## Contents:  
-* [[The Parser|Parser]] (can be used standalone and is the core technology of this project.)
+* [[New: Standalone Parser|Parser]]
 * [[What is GIML[i]?|Home#What is GIML[i]?]]
 * * [[A little example|Home#A little example]]
 * * [[GML structures (overview)|Home#GML structures]]
