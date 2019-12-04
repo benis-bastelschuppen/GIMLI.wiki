@@ -1,8 +1,8 @@
 # GIML[i] Documentation
 ## Game Induced Markup Language [interpreter]
 
-_This wiki is under construction, please be patient._
-_You can refer to the documentation in the repository meanwhile._
+_This is under construction, please be patient._
+_You can refer to the documentation in the repository meanwhile. (Almost everything copied right now, though)_
 
 You can read this wiki like a book: At the end of each page is a "Next"-link, so you can learn GML the...right way. :)
 
@@ -10,7 +10,7 @@ This is the GIMLI test site up and running (to give you the right feeling just f
 [http://ben0bi.dlinkddns.com](http://ben0bi.dlinkddns.com)  
 (note that I do not have an SSL-certificate and I am to lazy to set that up, so sorry for the lacking "s" in the http.)  
 
-_As of after v0.6.00 I am thinking about making a standalone GML parser where you can get the data for your own game which is made in Unity or something other which uses JavaScript. GML can then serve as multi-purpose-game-data structure. You could then just parse all GMLs and get your desired array...or something like that. I am also thinking of including tilesets and tilemaps (maps made up with tiles from a tileset). Just for your information, stay tuned. :)_
+As of v7.00, the _parser_, the _interpreter_ and the _parser-classes_ (data-structures to parse out of a file using the _parser_) are located in their own files. You can construct your very _own interpreter_ with your own "GML"-tags by using the _parser_ without the _interpreter_ from here and writing your _own parser-class/es_. Also, you can construct your _own GML-interpreter_ (with the GML structures given here) by using the _parser_ AND the _parser-classes_ provided here. Thinking here about an interpreter in the Unity Game Engine. ;)
 
 ## Contents:  
 * [[New: Standalone Parser|Parser]]
