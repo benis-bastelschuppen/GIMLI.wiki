@@ -2,10 +2,8 @@ As of v0.7.0, the parser and the interpreter are separated.
 
 This is the file structure and in which order to incorporate them:
 * _gml-parser.js_ -> you can use this parser standalone for your own independent projects.
-  * _gml-standard-parser.js_ -> you can use this with gml-parser.js for your own independent GIML-interpreter or game using e.g. Unity or RPGMaker (both supporting JavaScript).
+  * _gml-standard-parsers.js_ -> you can use this with gml-parser.js for your own independent GIML-interpreter or game using e.g. Unity or RPGMaker (both supporting JavaScript).
     * _gml-interpreter.js_ -> this actual interpreter which runs on [ben0bi.dlinkddns.com](http://ben0bi.dlinkddns.com)
-
-_Parser is currently in development on another project. Please be patient._
 
 The main functionality of the parser is to load in additional files (defined in your main file and also in that additional files*) and execute your main function after all the files were loaded. While loading, all registered parsers will parse "the shit" out of your files.
 
