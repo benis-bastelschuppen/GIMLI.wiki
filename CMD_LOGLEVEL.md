@@ -1,7 +1,7 @@
 # LOGLEVEL (jBash-command)
 
 This command controls how much output you have in the console.  
-Default is 3 (Debug messages) and later (after release of v1.0.0) 2 (Error messages).  
+Default is 3 (Debug messages) and later 2 (Warning messages) after release of v1.0.0.  
 
 * Prints out the loglevel if you give no parameter.
 * Sets the loglevel from a 0 to 4 if you give a number as parameter.
