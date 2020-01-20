@@ -5,11 +5,11 @@ This is, to say, the "main" command of the whole engine. With this command,
 all the rooms will be connected together. Mostly used as click command for items.
 
 Usage:
-jump [to] intern_roomname [x y]
+`jump [to] intern_roomname [x y]`
 
 **to** can be ommitted.
 
-[x, y] is the scroll position on the target room.
+[**x y**] is the scroll position on the target room.
 If not set, it will use the default. You need to add y also if you only use x.
 
 `jump myroom`
