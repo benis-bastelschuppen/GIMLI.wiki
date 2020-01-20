@@ -18,4 +18,4 @@ is the same as
 `link to http://masterbit.net`  
 `link to http://external_gml.com?my_start_room`
 
-Next: The [[link|CMD_LINK]] command.
+Next: The [[panel|CMD_PANEL]] command.
