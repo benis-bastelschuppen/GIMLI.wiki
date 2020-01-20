@@ -5,6 +5,8 @@ _This wiki is almost complete, it only lacks some jBash-commands. For your consi
 
 **(This version of) GIMLi is intended to be used on a PC with a mouse or touchpad and a display size > 640x480.**
 
+_Scrolling Bug: Maybe scrolling will not work if you load a GIMLi-site for the first time. Mostly it works again if you reload the page._
+
 You can read this wiki like a book: At the end of each page is a "Next"-link, so you can learn GML the...right way. :)
 
 This is the GIMLI test site up and running (to give you the right feeling just from start):  
