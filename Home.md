@@ -1,8 +1,7 @@
 # GIML[i] Documentation
 ## Game Induced Markup Language [interpreter]
 
-_This is under construction, please be patient._
-_You can refer to the documentation in the repository meanwhile. (Almost everything copied right now, though)_
+_This wiki is almost complete, it only lacks some jBash-commands. For your consideration._
 
 You can read this wiki like a book: At the end of each page is a "Next"-link, so you can learn GML the...right way. :)
 
