@@ -5,7 +5,7 @@ This is, to say, the "main" command of the whole engine. With this command,
 all the rooms will be connected together. Mostly used as click command for items.
 
 Usage:
-jump [to] intern_roomname [x, y]
+jump [to] intern_roomname [x y]
 
 **to** can be ommitted.
 
@@ -19,6 +19,6 @@ is the same as
 ## Examples
 `jump myroom`  
 `jump to myroom`  
-`jump to myroom 10, -50`
+`jump to myroom 10 -50`
 
 Next: The [[link|CMD_LINK]] command.
