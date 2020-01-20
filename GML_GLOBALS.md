@@ -4,6 +4,10 @@ There are some global values you need to consider. Some values can be set with m
 
 Optional parameters have a default value.
 
+WARNING: All values EXCEPT the GMLS tag will be ommitted if you do not use the GMLParsers.
+
+See below for the Power of the GMLS Tag.
+
 <table>
 <tr><td>Primary</td><td>Secondary</td><td>Default</td><td>Description</td></tr>
 <tr><td>GMLS</td><td>---</td><td>[empty array]</td><td>Array with the paths and names of additional GML files to load. You can use this tag in the additional files, too, to load even more additional files. It will include the directory of the file so you don't need to use the FOLDER tag everywhere.</td></tr>
@@ -39,5 +43,11 @@ These are the values and how to get them in the parser:
 </table>
 
 *** actualRoomIntern is the intern name of the actual displayed room and will be equal to startRoomIntern at startup if there is no other room given in the url.  
+
+## The Power Of The GMLS-Tag
+
+I put the GMLS tag algorithm outside of the GIML-parsers (the ones with the tags in it), into the root structure, so that you have it even if you use nothing but the Parser-Structure and your own parsers and tags. That is because the GMLS-Tag is very powerful: You can build complete databases with dependencies (but no search/SELECT right now) like in SQL or such, without using one line of additional code in your web project.
+
+E.g. You have a Users-Table and a Notes-Table. Each note was created by an user, so the Notes-Table depends on (or uses) the Users-Table. All you have to do now is to add `"GMLS": ["usertable.gml"]` into your Notes-table-file. You could also put all your tables into the same file but I do not recommend that. What I personally did in another project, is to put the dependencies of each table into another file called combo_mytable.gml. The project reads the combo-files and from there all the tables, including the "given" one. (combo_notes.gml would contain notestable.gml and usertable.gml) In that way you have full control of what tables are loaded in which view. If you put the GMLS directly into the tables, there could be overhead loading or backcalling. Backcallin will be prevented from the GML-Parser. I wrote it here just to mention it.
 
 Next: The [[SOUNDS|GML_SOUNDS]] structure
