@@ -10,7 +10,7 @@ See below for the Power of the GMLS Tag.
 
 <table>
 <tr><td>Primary</td><td>Secondary</td><td>Default</td><td>Description</td></tr>
-<tr><td>GMLS</td><td>---</td><td>[empty array]</td><td>Array with the paths and names of additional GML files to load. You can use this tag in the additional files, too, to load even more additional files. It will include the directory of the file so you don't need to use the FOLDER tag everywhere.</td></tr>
+<tr><td>GMLS</td><td>---</td><td>[empty array]</td><td>Array with the paths and names of additional GML files to load. You can use this tag in the additional files, too, to load even more additional files. It will include the directory of the file so you don't need to use the FOLDER tag everywhere. Also, backloading will be prevented. See below.</td></tr>
 <tr><td>STARTROOM</td><td>STARTLOCATION</td><td>---</td><td>The intern name of the startup location which is displayed when the page is loaded.</td></tr>
 <tr><td>SCALE</td><td>SCALEFACTOR</td><td>1.0</td><td>The global scale factor which will be applied to all rooms and items. Actually, the scale factor of the last loaded file will be taken, if there are more than one.</td></tr>
 <tr><td>ROOMS</td><td>LOCATIONS</td><td>[empty array]</td><td>Array containing all rooms with their values. See [[ROOMS|GML_ROOMS]].</td></tr>
