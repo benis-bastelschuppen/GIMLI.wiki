@@ -1,6 +1,9 @@
 # GIML[i] Documentation
 ## Game Induced Markup Language [interpreter]
 
+View the GIMLI test page on github.io:
+https://benis-bastelschuppen.github.io/GIMLI
+
 _This wiki is almost complete, it only lacks some jBash-commands. For your consideration._
 
 **(This version of) GIMLi is intended to be used on a PC with a mouse or touchpad and a display size > 640x480.**
