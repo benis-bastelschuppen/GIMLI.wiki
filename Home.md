@@ -12,10 +12,6 @@ _Scrolling Bug: Maybe scrolling will not work if you load a GIMLi-site for the f
 
 You can read this wiki like a book: At the end of each page is a "Next"-link, so you can learn GML the...right way. :)
 
-This is the GIMLI test site up and running (to give you the right feeling just from start):  
-[http://ben0bi.dlinkddns.com](http://ben0bi.dlinkddns.com)  
-(note that I do not have an SSL-certificate and I am to lazy to set that up, so sorry for the lacking "s" in the http.)  
-
 As of v7.00, the _parser_, the _interpreter_ and the _parser-classes_ (data-structures to parse out of a file using the _parser_) are located in their own files. You can construct your very _own interpreter_ with your own "GML"-tags by using the _parser_ without the _interpreter_ from here and writing your _own parser-class/es_. Also, you can construct your _own GML-interpreter_ (with the GML structures given here) by using the _parser_ AND the _parser-classes_ provided here. Thinking here about an interpreter in the Unity Game Engine. ;)
 
 ## Contents:  
