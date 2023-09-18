@@ -1,6 +1,8 @@
 # GIML[i] Documentation
 ## Game Induced Markup Language [interpreter]
 
+THIS PROJECT MOVED TO https://gimli.sourceforge.net
+
 View the GIMLI test page on github.io:
 https://benis-bastelschuppen.github.io/GIMLI
 
